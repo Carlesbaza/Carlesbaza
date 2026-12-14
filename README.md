@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Carles Baza Castro 👋
 
-<!--
-**Carlesbaza/Carlesbaza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student at Adrian College interested in **machine learning, data science and software development**.
+I'm currently looking for internship and entry-level opportunities.
 
-Here are some ideas to get you started:
+## Projects
+- **[ASL Alphabet Recognition](https://github.com/Carlesbaza/asl-alphabet-recognition)**:
+  deep learning model that recognizes the sign language alphabet from hand images
+  (TensorFlow/Keras, CNN, transfer learning). Test accuracy: 89.6%.
+- **[House Price Prediction](https://github.com/Carlesbaza/house-price-prediction)**:
+  regression and classification models to predict house prices on the Ames Housing
+  dataset (scikit-learn). R² = 0.93.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+Python · TensorFlow/Keras · scikit-learn · pandas · NumPy · Matplotlib · Seaborn · Jupyter/Colab · JavaScript
