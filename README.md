@@ -13,3 +13,6 @@ I'm currently looking for internship and entry-level opportunities.
 
 ## Skills
 Python · TensorFlow/Keras · scikit-learn · pandas · NumPy · Matplotlib · Seaborn · Jupyter/Colab · JavaScript
+
+## Contact
+📧 [carlesbaza@gmail.com](mailto:carlesbaza@gmail.com)
